@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami - Ruang AI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-brain"></i>
+                <span>Ruang AI</span>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="home.html">Edukasi AI</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="#form">Form</a></li>
+                    <li><a href="#info">Info</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Hubungi Kami</h1>
+            <p>Ada pertanyaan tentang AI? Ingin bekerja sama? Kami siap membantu!</p>
+        </div>
+    </section>
+
+    <!-- KONTEN UTAMA -->
+    <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 3rem;">
+            <!-- FORM KONTAK -->
+            <article id="form" class="content-card">
+                <h2><i class="fas fa-envelope"></i> Kirim Pesan</h2>
+                <p>Isi form di bawah ini dan kami akan membalas secepatnya.</p>
+                
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap *</label>
+                        <input type="text" id="nama" name="nama" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telepon">Nomor Telepon</label>
+                        <input type="tel" id="telepon" name="telepon">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subjek">Subjek *</label>
+                        <select id="subjek" name="subjek" required>
+                            <option value="">Pilih subjek...</option>
+                            <option value="tanya">Pertanyaan tentang AI</option>
+                            <option value="kerja-sama">Kerja Sama</option>
+                            <option value="keluhan">Keluhan</option>
+                            <option value="saran">Saran</option>
+                            <option value="lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="pesan">Pesan *</label>
+                        <textarea id="pesan" name="pesan" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">
+                        <i class="fas fa-paper-plane"></i> Kirim Pesan
+                    </button>
+                </form>
+            </article>
+            
+            <!-- INFORMASI KONTAK -->
+            <article id="info" class="content-card">
+                <h2><i class="fas fa-info-circle"></i> Informasi Kontak</h2>
+                <p>Anda juga bisa menghubungi kami melalui:</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div style="background: white; border-radius: var(--radius); padding: 2rem; text-align: center; box-shadow: var(--shadow); border-top: 4px solid var(--primary);">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Alamat Kantor</h3>
+                        <p>Jl. AI No. 123</p>
+                        <p>Jakarta Selatan</p>
+                        <p>Indonesia 12345</p>
+                    </div>
+                    
+                    <div style="background: white; border-radius: var(--radius); padding: 2rem; text-align: center; box-shadow: var(--shadow); border-top: 4px solid var(--primary);">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Telepon</h3>
+                        <p>(021) 1234-5678</p>
+                        <p>Senin - Jumat</p>
+                        <p>09:00 - 17:00 WIB</p>
+                    </div>
+                    
+                    <div style="background: white; border-radius: var(--radius); padding: 2rem; text-align: center; box-shadow: var(--shadow); border-top: 4px solid var(--primary);">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>info@ruangai.com</p>
+                        <p>support@ruangai.com</p>
+                        <p>Respon dalam 24 jam</p>
+                    </div>
+                    
+                    <div style="background: white; border-radius: var(--radius); padding: 2rem; text-align: center; box-shadow: var(--shadow); border-top: 4px solid var(--primary);">
+                        <div style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Jam Operasional</h3>
+                        <p>Senin - Jumat: 9-17</p>
+                        <p>Sabtu: 9-12</p>
+                        <p>Minggu: Tutup</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+        
+        <!-- FAQ SECTION -->
+        <article class="content-card">
+            <h2><i class="fas fa-question-circle"></i> Pertanyaan yang Sering Diajukan (FAQ)</h2>
+            
+            <div style="margin-top: 2rem;">
+                <div style="background-color: #f8fafc; padding: 1.5rem; border-radius: var(--radius); margin-bottom: 1rem;">
+                    <h3 style="color: var(--primary);">1. Apakah belajar di Ruang AI berbayar?</h3>
+                    <p>Kami menyediakan materi dasar secara gratis. Untuk konten premium dan sertifikasi, tersedia paket berbayar dengan harga terjangkau.</p>
+                </div>
+                
+                <div style="background-color: #f8fafc; padding: 1.5rem; border-radius: var(--radius); margin-bottom: 1rem;">
+                    <h3 style="color: var(--primary);">2. Apakah ada kelas offline?</h3>
+                    <p>Ya, kami menyelenggarakan workshop dan bootcamp offline di beberapa kota besar di Indonesia. Cek jadwal di website kami.</p>
+                </div>
+                
+                <div style="background-color: #f8fafc; padding: 1.5rem; border-radius: var(--radius); margin-bottom: 1rem;">
+                    <h3 style="color: var(--primary);">3. Bagaimana cara menjadi instruktur?</h3>
+                    <p>Kirim CV dan portfolio Anda ke careers@ruangai.com. Kami akan menghubungi Anda jika ada kesempatan.</p>
+                </div>
+            </div>
+        </article>
+        
+        <!-- MAP SECTION -->
+        <article class="content-card">
+            <h2><i class="fas fa-map"></i> Lokasi Kami</h2>
+            
+            <div style="margin-top: 2rem; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);">
+                <!-- Placeholder untuk Google Maps -->
+                <div style="width: 100%; height: 400px; background-color: #e2e8f0; display: flex; align-items: center; justify-content: center; color: var(--gray);">
+                    <div style="text-align: center;">
+                        <i class="fas fa-map-marker-alt" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                        <h3>Peta Lokasi</h3>
+                        <p>Jl. AI No. 123, Jakarta Selatan</p>
+                        <p>(Tampilan peta akan muncul di sini)</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn" onclick="openDirections()">
+                    <i class="fas fa-directions"></i> Dapatkan Petunjuk Arah
+                </button>
+                <button class="btn" onclick="openMaps()" style="background-color: var(--gray);">
+                    <i class="fas fa-external-link-alt"></i> Buka di Google Maps
+                </button>
+            </div>
+        </article>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>Ruang AI</h3>
+                    <p>Platform edukasi kecerdasan buatan terpercaya di Indonesia.</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    <p><i class="fas fa-envelope"></i> info@ruangai.com</p>
+                </div>
+                
+                <div>
+                    <h3>Navigasi</h3>
+                    <p><a href="index.html" style="color: #cbd5e1;">Home Page</a></p>
+                    <p><a href="home.html" style="color: #cbd5e1;">Edukasi AI</a></p>
+                    <p><a href="about.html" style="color: #cbd5e1;">About Us</a></p>
+                    <p><a href="contact.html" style="color: #cbd5e1;">Contact</a></p>
+                </div>
+                
+                <div>
+                    <h3>Sosial Media</h3>
+                    <p><i class="fab fa-instagram"></i> @ruangai</p>
+                    <p><i class="fab fa-youtube"></i> Ruang AI Channel</p>
+                    <p><i class="fab fa-github"></i> github.com/ruangai</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; Ruang AI 2024 - Website Media Edukasi AI.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">Halaman: Contact Us | Dibuat dengan HTML & CSS</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Script khusus untuk contact.html
+        document.addEventListener('DOMContentLoaded', function() {
+            // Highlight menu Contact sebagai aktif
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                if(link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Form submission
+            const contactForm = document.getElementById('contactForm');
+            if(contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Ambil data form
+                    const nama = document.getElementById('nama').value;
+                    const email = document.getElementById('email').value;
+                    const subjek = document.getElementById('subjek').value;
+                    
+                    // Simulasi pengiriman
+                    alert(`Terima kasih ${nama}! Pesan Anda telah dikirim.\n\nKami akan membalas ke ${email} dalam 1x24 jam.\n\nSubjek: ${subjek}`);
+                    
+                    // Reset form
+                    contactForm.reset();
+                });
+            }
+        });
+        
+        // Fungsi untuk map
+        function openDirections() {
+            alert('Ini akan membuka Google Maps dengan petunjuk arah ke lokasi kami.');
+        }
+        
+        function openMaps() {
+            alert('Membuka lokasi kami di Google Maps...');
+            // window.open('https://maps.google.com/?q=Jl+AI+No+123+Jakarta+Selatan', '_blank');
+        }
+    </script>
+</body>
+</html>

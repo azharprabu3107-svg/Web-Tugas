@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruang AI - Platform Edukasi Kecerdasan Buatan</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styling tambahan untuk halaman utama */
+        .feature-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-top: 4px solid var(--primary);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .welcome-section {
+            text-align: center;
+            padding: 4rem 0;
+        }
+        
+        .quick-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .stats-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 3rem 0;
+            margin: 3rem 0;
+            border-radius: var(--radius);
+        }
+        
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-brain"></i>
+                <span>Ruang AI</span>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="home.html">Edukasi AI</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#features">Features</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h1>Selamat Datang di Ruang AI</h1>
+            <p>Platform edukasi kecerdasan buatan terpercaya di Indonesia. Belajar AI dengan cara yang menyenangkan dan interaktif.</p>
+            <a href="home.html" class="btn">Mulai Belajar AI</a>
+        </div>
+    </section>
+
+    <!-- KONTEN UTAMA -->
+    <div class="container">
+        <div class="welcome-section">
+            <h2>Belajar AI Tidak Perlu Ribet!</h2>
+            <p>Ruang AI hadir untuk memudahkan Anda memahami konsep-konsep kecerdasan buatan dari dasar hingga tingkat lanjut.</p>
+            
+            <div class="quick-links">
+                <a href="home.html#basics" class="btn">Dasar-dasar AI</a>
+                <a href="home.html#video" class="btn">Video Tutorial</a>
+                <a href="home.html#demo" class="btn">Demo Chatbot</a>
+                <a href="contact.html" class="btn">Konsultasi</a>
+            </div>
+        </div>
+        
+        <section id="features" class="content-card">
+            <h2><i class="fas fa-star"></i> Fitur Unggulan</h2>
+            
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Materi Lengkap</h3>
+                    <p>Dari konsep dasar hingga implementasi praktis AI dalam bisnis dan kehidupan sehari-hari.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Tutorial</h3>
+                    <p>Belajar melalui video penjelasan yang mudah dipahami dengan contoh nyata.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Demo Interaktif</h3>
+                    <p>Coba langsung demo chatbot AI dan lihat bagaimana kecerdasan buatan bekerja.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="stats-section">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 2rem;">Statistik Kami</h2>
+                <div class="stats-container">
+                    <div>
+                        <h3 style="font-size: 2.5rem;">5,000+</h3>
+                        <p>Pengguna Aktif</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 2.5rem;">150+</h3>
+                        <p>Video Tutorial</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 2.5rem;">50+</h3>
+                        <p>Proyek Selesai</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 2.5rem;">98%</h3>
+                        <p>Kepuasan Pengguna</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="content-card">
+            <h2><i class="fas fa-road"></i> Mulai Perjalanan AI Anda</h2>
+            <p>Ikuti langkah-langkah berikut untuk memulai belajar AI:</p>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div>
+                        <h4>Daftar Gratis</h4>
+                        <p>Buat akun Anda untuk mengakses materi dasar secara gratis.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div>
+                        <h4>Pelajari Dasar-dasar</h4>
+                        <p>Mulai dengan modul dasar AI untuk pemahaman yang kuat.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div>
+                        <h4>Praktik Langsung</h4>
+                        <p>Coba demo dan proyek praktis untuk menerapkan pengetahuan.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div>
+                        <h4>Bergabung dengan Komunitas</h4>
+                        <p>Diskusikan dengan sesama pembelajar AI di forum kami.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="home.html" class="btn" style="padding: 1rem 3rem; font-size: 1.1rem;">
+                    <i class="fas fa-play-circle"></i> Mulai Sekarang
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>Ruang AI</h3>
+                    <p>Platform edukasi kecerdasan buatan terpercaya di Indonesia.</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+                    <p><i class="fas fa-envelope"></i> info@ruangai.com</p>
+                </div>
+                
+                <div>
+                    <h3>Halaman Website</h3>
+                    <p><a href="index.html" style="color: #cbd5e1;">Home Page</a></p>
+                    <p><a href="home.html" style="color: #cbd5e1;">Edukasi AI (Konten Lengkap)</a></p>
+                    <p><a href="about.html" style="color: #cbd5e1;">About Us</a></p>
+                    <p><a href="contact.html" style="color: #cbd5e1;">Contact Us</a></p>
+                </div>
+                
+                <div>
+                    <h3>Materi Edukasi</h3>
+                    <p><a href="home.html#basics" style="color: #cbd5e1;">Dasar-dasar AI</a></p>
+                    <p><a href="home.html#video" style="color: #cbd5e1;">Video Tutorial</a></p>
+                    <p><a href="home.html#demo" style="color: #cbd5e1;">Demo Chatbot</a></p>
+                    <p><a href="home.html#css" style="color: #cbd5e1;">CSS untuk Web</a></p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; Ruang AI 2024 - Website Media Edukasi AI.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">Multi-page Website | Dibuat dengan HTML, CSS, dan JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Script khusus untuk index.html
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animasi untuk feature cards
+            const featureCards = document.querySelectorAll('.feature-card');
+            featureCards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.2}s`;
+                card.style.animation = 'fadeIn 0.5s ease';
+            });
+            
+            // Highlight menu Home sebagai aktif
+            const currentPage = window.location.pathname.split('/').pop();
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                if(link.getAttribute('href') === currentPage || 
+                   (currentPage === '' && link.getAttribute('href') === 'index.html')) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
